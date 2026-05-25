@@ -38,7 +38,7 @@
   "dependencies": {
     "@aws-amplify/cache": "^2.1.6",
     "@aws-amplify/core": "^2.2.5",
-    "uuid": "^3.2.1"
+    "uuid": "^14.0.0"
   },
   "jest": {
     "globals": {
