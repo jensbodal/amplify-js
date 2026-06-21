@@ -37,7 +37,7 @@
     "@aws-amplify/storage": "^2.2.1",
     "@aws-sdk/eventstream-marshaller": "0.1.0-preview.2",
     "@aws-sdk/util-utf8-node": "0.1.0-preview.1",
-    "uuid": "^3.2.1"
+    "uuid": "^14.0.1"
   },
   "jest": {
     "globals": {
